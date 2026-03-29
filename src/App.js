@@ -3,6 +3,7 @@ import News from './components/News';
 function App() {
   return (
     <News></News>
+    
   );
 }
 
